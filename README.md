@@ -1,6 +1,6 @@
 # Monte Carlo simulator
 
-Estimating things by throwing random numbers at them. My first probability project.s  
+Estimating things by throwing random numbers at them. My first probability project. 
 
 Three experiments:
 
